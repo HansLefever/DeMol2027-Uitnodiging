@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>De Mol 2027 – Nieuwjaarsuitnodiging</title>
+  <meta name="description" content="Gelukkig Nieuwjaar! Doe mee met De Mol 2027 en vul de vragenlijst in.">
+  <meta name="theme-color" content="#062719">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; background: #03170f; }
+    body { display: flex; justify-content: center; }
+    main { width: min(100%, 720px); }
+    .kaart { position: relative; width: 100%; line-height: 0; }
+    .kaart img { display: block; width: 100%; height: auto; }
+    /* Klikbare zone ligt over de groene knop in de afbeelding. */
+    .vragenlijst {
+      position: absolute;
+      left: 21.4%;
+      top: 78.8%;
+      width: 55.2%;
+      height: 7.3%;
+      border-radius: 999px;
+      display: block;
+      -webkit-tap-highlight-color: transparent;
+      cursor: pointer;
+    }
+    .vragenlijst:focus-visible {
+      outline: 3px solid white;
+      outline-offset: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="kaart">
+      <img src="uitnodiging.webp" alt="Nieuwjaarsuitnodiging De Mol 2027">
+      <a class="vragenlijst"
+         href="https://hanslefever.github.io/VragenlijstDeMol2027/"
+         aria-label="Vul de vragenlijst van De Mol 2027 in"></a>
+    </div>
+  </main>
+</body>
+</html>
